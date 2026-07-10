@@ -4,6 +4,12 @@ A small UIKit + Storyboard iOS card game. The player is assigned to the **East**
 
 Built to `IMPLEMENTATION_SPEC.md` — single `Main.storyboard`, no SwiftUI.
 
+
+
+
+https://github.com/user-attachments/assets/a9a46605-292c-4317-8d74-05dcc7c2ba8c
+
+
 ## Requirements
 
 - Xcode 15 or newer (built and verified on Xcode 26).
